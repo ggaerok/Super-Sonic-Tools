@@ -83,6 +83,7 @@ a.q:hover,a.q:active{transform:translateY(-2px)}
 .ico{overflow:hidden}
 .ico svg{width:62px;height:62px;display:block}
 .ico.big svg{width:60px;height:60px}
+.ico.crop svg{width:100%;height:100%}
 a.app:hover .ico,a.app:active .ico{transform:translateY(-3px)}
 .lab{font-size:13.5px;font-weight:700;line-height:1.25;letter-spacing:-.02em;color:var(--fg-2);word-break:keep-all;overflow-wrap:anywhere;max-width:100%}
 .note{display:block;margin-top:1px;font-size:11px;font-weight:700;color:#C4262E;letter-spacing:-.02em}
@@ -152,6 +153,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
   .ico{width:60px;height:60px;border-radius:20px;font-size:39px}
   .ico svg{width:53px;height:53px}
   .ico.big svg{width:52px;height:52px}
+  .ico.crop svg{width:100%;height:100%}
   .lab{font-size:12.5px}
   .seg{font-size:12px}
   .wid .wt{gap:8px}
@@ -424,14 +426,14 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 
 <script>
 /* 도구 데이터: 새 링크는 이 배열에 한 줄씩 추가합니다.
-   h: 도구 색(0~360 색상 각도, 날짜 칩·위젯 색), bg: 아이콘 배경색(그림이 잘 보이는 색), icon: 이모지, svg: 직접 그린 그림 id(있으면 이모지 대신 사용), big: 그림을 칸에 가득 차게, parts: 3버튼 위젯(화면 아래쪽에 모아 표시) */
+   h: 도구 색(0~360 색상 각도, 날짜 칩·위젯 색), bg: 아이콘 배경색(그림이 잘 보이는 색), icon: 이모지, svg: 직접 그린 그림 id(있으면 이모지 대신 사용), big: 그림을 칸에 가득 차게, crop: 그림 속 배경으로 칸 전체를 채울 때 잘라 쓸 영역(viewBox), parts: 3버튼 위젯(화면 아래쪽에 모아 표시) */
 var TOOLS = [
   { name: "비행기 타겟", h: 205, bg: "#A9D4F5", svg: "i-planetarget2",       url: "https://nysc-airplane-target.vercel.app",   icon: "✈️" },
   { name: "회.물.공. 기록표", h: 255, bg: "#E0D6FA", svg: "i-orbitlog",        url: "https://nysc-revolution.vercel.app",        icon: "🏆" },
   { name: "팀 뽑기 게임", h: 350, bg: "#FAD3DA", svg: "i-roulette",       url: "https://nyscdart.vercel.app",               icon: "🎯" },
   { name: "좌석배치표", h: 110, bg: "#C9F0C2", svg: "i-cinema", url: "https://nyscseatingchart.vercel.app",       icon: "🪑" },
   { name: "라.페. 사진 공유", h: 172, bg: "#C4EEEA", svg: "i-lightcam", url: "https://nysc-astrophotography.vercel.app/admin", icon: "📸" },
-  { name: "천체투영관", h: 28, bg: "#FBD9B8", svg: "i-planetarium2",      url: "https://nysc-planetarium.vercel.app",       icon: "🌍" },
+  { name: "천체투영관", h: 28, bg: "#FBD9B8", svg: "i-planetarium2", crop: "3 2.5 58 58",      url: "https://nysc-planetarium.vercel.app",       icon: "🌍" },
   { name: "GPS Viewer(Vercel)", h: 225, icon: "🛰️", parts: [
     { name: "운영관리", url: "https://nyscgps.vercel.app/" },
     { name: "GPS실행",  url: "https://nyscgps.vercel.app/location" },
@@ -454,7 +456,7 @@ var TOOLS = [
   ] },
   { name: "코스믹코드 해독", h: 45, bg: "#FFEBA8", svg: "i-alien", big: true, url: "https://nysc-space-message-sol.vercel.app", icon: "💬" },
   { name: "코스믹코드 제작", h: 45, bg: "#FFEBA8", svg: "i-astronaut", big: true,     url: "https://nysc-space-message.vercel.app",     icon: "✉️" },
-  { name: "45도 거리 계산", h: 265, bg: "#E6DCF8", svg: "i-angle45",     url: "https://20260716.vercel.app",               icon: "🚀" },
+  { name: "45도 거리 계산", h: 265, bg: "#E6DCF8", svg: "i-angle45", crop: "3 3.5 58 58",     url: "https://20260716.vercel.app",               icon: "🚀" },
   { name: "실시간 GPS", h: 215, bg: "#D5E1F3",         url: "https://nysc-gps.ggaerok-kor.workers.dev/", icon: "📍", note: "시험중 사용금지" }
 ];
 
@@ -698,8 +700,9 @@ function iconNode(t){
   var sp = document.createElement("span");
   sp.setAttribute("aria-hidden", "true");
   if (t.svg){
-    var sv = document.createElementNS(NS, "svg"); sv.setAttribute("viewBox", "0 0 64 64");
-    var us = document.createElementNS(NS, "use"); us.setAttribute("href", "#" + t.svg);
+    var sv = document.createElementNS(NS, "svg"); sv.setAttribute("viewBox", t.crop || "0 0 64 64");
+    if (t.crop) sv.setAttribute("preserveAspectRatio", "xMidYMid slice");
+    var us = document.createElementNS(NS, "use"); us.setAttribute("href", "#" + t.svg); us.setAttribute("width", "64"); us.setAttribute("height", "64");
     sv.appendChild(us); sp.appendChild(sv);
   } else sp.textContent = t.icon || "";
   return sp;
@@ -751,7 +754,7 @@ TOOLS.filter(function(t){ return !t.parts; }).concat(TOOLS.filter(function(t){ r
   a.className = "app"; a.style.setProperty("--h", t.h != null ? t.h : 40);
   if (t.bg) a.style.setProperty("--bg", t.bg);
   if (t.url){ a.href = t.url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.setAttribute("aria-label", t.name + " 열기"); }
-  var ic = iconNode(t); ic.className = "ico" + (t.big ? " big" : ""); a.appendChild(ic);
+  var ic = iconNode(t); ic.className = "ico" + (t.big ? " big" : "") + (t.crop ? " crop" : ""); a.appendChild(ic);
   var lab = document.createElement("span"); lab.className = "lab"; lab.textContent = t.name;
   if (t.note){ var nt = document.createElement("span"); nt.className = "note"; nt.textContent = t.note; lab.appendChild(nt); }
   a.appendChild(lab);

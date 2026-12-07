@@ -384,14 +384,16 @@ footer{
 body{margin:0}
 [hidden]{display:none!important}
 
-/* 큰 버튼 소식 칸: 날짜 | UP 칩을 오른쪽 아래에, 소식 없으면 칸 자체를 숨김 */
+/* 모든 버튼 소식 칸: 날짜 | UP 칩을 오른쪽 아래에, 소식 없으면 칸 자체를 숨김 */
 .tile.split.has-last{grid-template-rows:30px minmax(0,1fr) 24px;min-height:92px}
 .tile.split.has-last:has(.sinfo.empty){grid-template-rows:30px minmax(0,1fr);min-height:72px}
-.sinfo{margin:0 8px 6px;height:18px;align-self:end;justify-self:end;width:fit-content;max-width:calc(100% - 16px);padding:0;gap:0;overflow:hidden;border:1px solid color-mix(in srgb,var(--c,var(--accent)) 45%,var(--line));border-radius:5px;background:transparent;color:var(--c,var(--accent));justify-content:flex-start}
-.sinfo i{margin:0;padding:0 6px;font-size:9px;font-weight:700;color:#B9C3E6;align-self:stretch;display:flex;align-items:center}
-.sinfo span.up{align-self:stretch;display:flex;align-items:center;padding:0 6px;border-radius:0;background:color-mix(in srgb,var(--c,var(--accent)) 22%,transparent);font-size:9px;letter-spacing:.1em;color:var(--c,var(--accent))}
-.sinfo span.up:after{content:""}
-.sinfo.empty{display:none!important}
+.sinfo,.lastbar{margin:0 8px 6px;height:18px;align-self:end;justify-self:end;width:fit-content;max-width:calc(100% - 16px);padding:0;gap:0;overflow:hidden;border:1px solid color-mix(in srgb,var(--c,var(--accent)) 45%,var(--line));border-radius:5px;background:transparent;color:var(--c,var(--accent));justify-content:flex-start}
+.sinfo i,.lastbar i{margin:0;padding:0 6px;font-size:9px;font-weight:700;color:#B9C3E6;align-self:stretch;display:flex;align-items:center}
+.sinfo span.up,.lastbar span.up{align-self:stretch;display:flex;align-items:center;padding:0 6px;border-radius:0;background:color-mix(in srgb,var(--c,var(--accent)) 22%,transparent);font-size:9px;letter-spacing:.1em;color:var(--c,var(--accent))}
+.sinfo span.up:after,.lastbar span.up:after{content:""}
+.sinfo.empty,.lastbar.empty{display:none!important}
+.tile.two{grid-template-rows:minmax(0,1fr) 24px;min-height:76px}
+.tile.two:has(.lastbar.empty){grid-template-rows:minmax(0,1fr);min-height:64px}
 </style>
 
 </head>
@@ -601,7 +603,7 @@ function refreshTileInfo(){
     var dt = u.d.slice(5).replace("-", ".");
     var i = document.createElement("i"); i.textContent = dt;
     x.el.appendChild(i);
-    var s = document.createElement("span"); s.textContent = x.el.classList.contains("sinfo") ? "UP" : "UPDATE"; s.className = "up"; x.el.appendChild(s);
+    var s = document.createElement("span"); s.textContent = "UP"; s.className = "up"; x.el.appendChild(s);
     x.el.title = dt + " " + u.text;
     x.el.style.display = "";
     bindInfo(x);

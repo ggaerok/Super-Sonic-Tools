@@ -165,6 +165,10 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
 <!-- 도구 그림: 이모지가 제목과 맞지 않는 도구에 쓰는 직접 그린 그림 -->
 <defs>
+  <linearGradient id="cv-back" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0566A"/><stop offset="1" stop-color="#C42A40"/></linearGradient>
+  <linearGradient id="cv-seat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D93A50"/><stop offset="1" stop-color="#A41F33"/></linearGradient>
+  <linearGradient id="cv-arm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A4F63"/><stop offset="1" stop-color="#2C3042"/></linearGradient>
+  <linearGradient id="cv-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#CFE6FF"/></linearGradient>
   <linearGradient id="g-dome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C9D1E6"/></linearGradient>
   <radialGradient id="g-sky" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#3A3F9E"/><stop offset=".6" stop-color="#1A1F5C"/><stop offset="1" stop-color="#0B0E33"/></radialGradient>
   <linearGradient id="g-trail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF4FD8"/><stop offset=".5" stop-color="#FFD84F"/><stop offset="1" stop-color="#4FE3FF"/></linearGradient>
@@ -296,6 +300,34 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
     <path d="M0 -9 L-5 -14 V-7 Z M0 -9 L5 -14 V-7 Z" fill="#22B07D"/>
   </g>
 </symbol>
+<!-- 좌석배치표: 스크린을 향한 영화관 좌석 줄 -->
+<symbol id="i-cinema" viewBox="0 0 64 64">
+  <rect x="6" y="4" width="52" height="16" rx="3" fill="url(#cv-screen)"/>
+  <path d="M6 20 L2 24 H62 L58 20 Z" fill="#9AA6C2"/>
+  <g fill="url(#cv-back)">
+    <rect x="11.5" y="28" width="9" height="9" rx="3"/><rect x="22" y="28" width="9" height="9" rx="3"/><rect x="32.5" y="28" width="9" height="9" rx="3"/><rect x="43" y="28" width="9" height="9" rx="3"/>
+  </g>
+  <rect x="11" y="36" width="42" height="3" rx="1.5" fill="#8C1A2C"/>
+  <g fill="url(#cv-back)">
+    <rect x="7" y="41" width="11" height="11" rx="3.5"/><rect x="19.5" y="41" width="11" height="11" rx="3.5"/><rect x="33.5" y="41" width="11" height="11" rx="3.5"/><rect x="46" y="41" width="11" height="11" rx="3.5"/>
+  </g>
+  <rect x="5" y="51" width="54" height="3.5" rx="1.7" fill="#8C1A2C"/>
+  <rect x="2" y="56" width="60" height="5" rx="2" fill="#4A4F63"/>
+</symbol>
+<!-- 팀 뽑기 게임: 팀 색 룰렛 -->
+<symbol id="i-roulette" viewBox="0 0 64 64">
+  <g transform="translate(32 35)">
+    <circle r="25" fill="#fff"/>
+    <path d="M0 0 L0 -22 A22 22 0 0 1 19.05 -11 Z" fill="#E5484D"/>
+    <path d="M0 0 L19.05 -11 A22 22 0 0 1 19.05 11 Z" fill="#3F6FE0"/>
+    <path d="M0 0 L19.05 11 A22 22 0 0 1 0 22 Z" fill="#F2B21B"/>
+    <path d="M0 0 L0 22 A22 22 0 0 1 -19.05 11 Z" fill="#2E9E4E"/>
+    <path d="M0 0 L-19.05 11 A22 22 0 0 1 -19.05 -11 Z" fill="#B07CFF"/>
+    <path d="M0 0 L-19.05 -11 A22 22 0 0 1 0 -22 Z" fill="#FF8A3D"/>
+    <circle r="5" fill="#fff"/><circle r="2.4" fill="#3B4256"/>
+  </g>
+  <path d="M32 15 L26 3 H38 Z" fill="#3B4256"/>
+</symbol>
 </svg>
 
 
@@ -343,8 +375,8 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 var TOOLS = [
   { name: "비행기 타겟", h: 205, svg: "i-papertarget",       url: "https://nysc-airplane-target.vercel.app",   icon: "✈️" },
   { name: "회.물.공. 기록표", h: 40, svg: "i-orbitlog",        url: "https://nysc-revolution.vercel.app",        icon: "🏆" },
-  { name: "팀 뽑기 게임", h: 350, svg: "i-teampick",       url: "https://nyscdart.vercel.app",               icon: "🎯" },
-  { name: "좌석배치표", h: 120,         url: "https://nyscseatingchart.vercel.app",       icon: "🪑" },
+  { name: "팀 뽑기 게임", h: 350, svg: "i-roulette",       url: "https://nyscdart.vercel.app",               icon: "🎯" },
+  { name: "좌석배치표", h: 120, svg: "i-cinema", url: "https://nyscseatingchart.vercel.app",       icon: "🪑" },
   { name: "라,페. 사진 공유", h: 170, svg: "i-lightpaint", url: "https://nysc-astrophotography.vercel.app/admin", icon: "📸" },
   { name: "천체투영관", h: 275, svg: "i-planetarium",      url: "https://nysc-planetarium.vercel.app",       icon: "🌍" },
   { name: "GPS Viewer(Vercel)", h: 225, icon: "🛰️", parts: [

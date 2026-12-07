@@ -176,7 +176,7 @@ a.q:hover,a.q:active{transform:translateY(-2px);border-color:var(--accent)}
   background:color-mix(in srgb,var(--c) 10%,transparent);
   overflow:hidden;
 }
-.head .ttl{font-family:var(--font-display);font-weight:800;font-size:clamp(11px,3.3vw,13px);letter-spacing:.01em;color:var(--c);white-space:nowrap;line-height:1}
+.head .ttl{font-family:var(--font-display);font-weight:800;font-size:clamp(11.5px,3.7vw,14.5px);letter-spacing:.01em;color:var(--c);white-space:nowrap;line-height:1}
 .head .logo{display:block;height:22px;width:auto;aspect-ratio:var(--ar)}
 .seg{
   min-width:0;
@@ -325,7 +325,7 @@ a.q:hover,a.q:active{transform:translateY(-2px);border-color:var(--accent)}
 .tile.two{padding:0;gap:0;display:grid;grid-template-rows:minmax(0,1fr) 21px;min-height:64px;height:100%;overflow:hidden}
 .tile.two .tmain{display:flex;align-items:center;gap:10px;padding:0 12px;min-height:0}
 .tile.two .orb{width:30px;height:30px;font-size:17px;flex:none}
-.tile.two .name{font-size:13.5px;line-height:1.2}
+.tile.two .name{font-size:15.5px;line-height:1.2}
 .lastbar,.sinfo{display:flex;align-items:center;padding:0 10px;font-size:10px;line-height:1;color:var(--muted);white-space:nowrap;overflow:hidden;border-top:1px solid var(--line);background:color-mix(in srgb,var(--c,var(--accent)) 9%,transparent)}
 .lastbar{padding:0 12px}
 .lastbar.empty,.sinfo.empty{opacity:.5}
@@ -457,7 +457,7 @@ var TOOLS = [
   { name: "회.물.공. 기록표",        url: "https://nysc-revolution.vercel.app",        icon: "🏆", color: "var(--c-rose)" },
   { name: "팀 뽑기 게임",       url: "https://nyscdart.vercel.app",               icon: "🎯", color: "var(--c-mint)" },
   { name: "좌석배치표",         url: "https://nyscseatingchart.vercel.app",       icon: "🪑", color: "var(--c-sand)" },
-  { name: "라이트 페인팅 사진 공유", url: "https://nysc-astrophotography.vercel.app/admin", icon: "📸", color: "var(--c-lagoon)" },
+  { name: "라,페. 사진 공유", url: "https://nysc-astrophotography.vercel.app/admin", icon: "📸", color: "var(--c-lagoon)" },
   { name: "천체투영관",      url: "https://nysc-planetarium.vercel.app",       icon: "🌍", color: "var(--c-lilac)" },
   { name: "GPS Viewer(Vercel)", color: "var(--c-sky)", parts: [
     { name: "운영관리", url: "https://nyscgps.vercel.app/" },
@@ -574,7 +574,7 @@ var UPDATES = [
 ];
 var UP_COLOR = { "Cosmos Ball": "var(--c-pink)", "Solar System": "var(--c-lime)", "좌석배치표": "var(--c-sand)", "라이트페인팅": "var(--c-mint)", "GPS Viewer": "var(--c-sky)", "종이비행기 타겟": "var(--c-ember)", "팀 뽑기 게임": "var(--c-lilac)" };
 var tileInfo = [];
-var TILE_ALIAS = { "라이트 페인팅 사진 공유": "라이트페인팅", "비행기 타겟": "종이비행기 타겟", "GPS Viewer(Vercel)": "GPS Viewer", "GPS Viewer(Render)": "GPS Viewer", "천체투영관": "플라네타리움" };
+var TILE_ALIAS = { "라,페. 사진 공유": "라이트페인팅", "비행기 타겟": "종이비행기 타겟", "GPS Viewer(Vercel)": "GPS Viewer", "GPS Viewer(Render)": "GPS Viewer", "천체투영관": "플라네타리움" };
 function toolKey(s){ return String(s || "").replace(/\s+/g, "").toLowerCase(); }
 function latestFor(tool){
   var k = toolKey(tool);

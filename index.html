@@ -215,7 +215,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
   <g fill="#5B8CFF"><circle cx="45" cy="47" r="1.6"/></g>
 </symbol>
 
-<!-- 라,페. 사진 공유: 어두운 사진 위 빛 그림 궤적 -->
+<!-- 라.페. 사진 공유: 어두운 사진 위 빛 그림 궤적 -->
 <symbol id="i-lightpaint" viewBox="0 0 64 64">
   <rect x="7" y="12" width="44" height="40" rx="5" fill="#fff" transform="rotate(-8 29 32)"/>
   <rect x="10" y="10" width="47" height="42" rx="5" fill="#fff"/>
@@ -377,7 +377,7 @@ var TOOLS = [
   { name: "회.물.공. 기록표", h: 40, svg: "i-orbitlog",        url: "https://nysc-revolution.vercel.app",        icon: "🏆" },
   { name: "팀 뽑기 게임", h: 350, svg: "i-roulette",       url: "https://nyscdart.vercel.app",               icon: "🎯" },
   { name: "좌석배치표", h: 120, svg: "i-cinema", url: "https://nyscseatingchart.vercel.app",       icon: "🪑" },
-  { name: "라,페. 사진 공유", h: 170, svg: "i-lightpaint", url: "https://nysc-astrophotography.vercel.app/admin", icon: "📸" },
+  { name: "라.페. 사진 공유", h: 170, svg: "i-lightpaint", url: "https://nysc-astrophotography.vercel.app/admin", icon: "📸" },
   { name: "천체투영관", h: 275, svg: "i-planetarium",      url: "https://nysc-planetarium.vercel.app",       icon: "🌍" },
   { name: "GPS Viewer(Vercel)", h: 225, icon: "🛰️", parts: [
     { name: "운영관리", url: "https://nyscgps.vercel.app/" },
@@ -494,7 +494,7 @@ var UPDATES = [
 ];
 var UP_COLOR = { "Cosmos Ball": "var(--c-pink)", "Solar System": "var(--c-lime)", "좌석배치표": "var(--c-sand)", "라이트페인팅": "var(--c-mint)", "GPS Viewer": "var(--c-sky)", "종이비행기 타겟": "var(--c-ember)", "팀 뽑기 게임": "var(--c-lilac)" };
 var tileInfo = [];
-var TILE_ALIAS = { "라,페. 사진 공유": "라이트페인팅", "비행기 타겟": "종이비행기 타겟", "GPS Viewer(Vercel)": "GPS Viewer", "GPS Viewer(Render)": "GPS Viewer", "천체투영관": "플라네타리움" };
+var TILE_ALIAS = { "라.페. 사진 공유": "라이트페인팅", "비행기 타겟": "종이비행기 타겟", "GPS Viewer(Vercel)": "GPS Viewer", "GPS Viewer(Render)": "GPS Viewer", "천체투영관": "플라네타리움" };
 function toolKey(s){ return String(s || "").replace(/\s+/g, "").toLowerCase(); }
 function latestFor(tool){
   var k = toolKey(tool);

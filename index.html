@@ -77,11 +77,11 @@ a.q:hover,a.q:active{transform:translateY(-2px)}
 .app{display:flex;flex-direction:column;align-items:center;gap:7px;width:100%;text-align:center}
 .ico{
   position:relative;display:grid;place-items:center;width:70px;height:70px;border-radius:24px;
-  background:var(--bg,hsl(var(--h) 75% 86%));font-size:36px;line-height:1;font-family:var(--emoji);
+  background:var(--bg,hsl(var(--h) 75% 86%));font-size:46px;line-height:1;font-family:var(--emoji);
   transition:transform .16s ease;
 }
-.ico svg{width:48px;height:48px;display:block}
-.ico.big{overflow:hidden}
+.ico{overflow:hidden}
+.ico svg{width:62px;height:62px;display:block}
 .ico.big svg{width:60px;height:60px}
 a.app:hover .ico,a.app:active .ico{transform:translateY(-3px)}
 .lab{font-size:13.5px;font-weight:700;line-height:1.25;letter-spacing:-.02em;color:var(--fg-2);word-break:keep-all;overflow-wrap:anywhere;max-width:100%}
@@ -149,8 +149,8 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 @media (max-width:359px){
   h1{font-size:28px}
   .upd-btn{padding:9px 11px;font-size:13.5px}
-  .ico{width:60px;height:60px;border-radius:20px;font-size:30px}
-  .ico svg{width:42px;height:42px}
+  .ico{width:60px;height:60px;border-radius:20px;font-size:39px}
+  .ico svg{width:53px;height:53px}
   .ico.big svg{width:52px;height:52px}
   .lab{font-size:12.5px}
   .seg{font-size:12px}
@@ -212,7 +212,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 </symbol>
 
 <!-- 회.물.공. 기록표: 클립보드 위 공전 궤도 그림 -->
-<symbol id="i-orbitlog" viewBox="0 0 64 64">
+<symbol id="i-orbitlog" viewBox="2.5 2.5 59.0 59.0">
   <rect x="11" y="9" width="42" height="51" rx="5" fill="url(#g-board)"/>
   <rect x="15" y="14" width="34" height="42" rx="2" fill="#FFFDF6"/>
   <rect x="23" y="6" width="18" height="8" rx="3" fill="#8E9BB5"/><rect x="27" y="4" width="10" height="5" rx="2.5" fill="#B4BED3"/>
@@ -274,7 +274,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 </symbol>
 
 <!-- 45도 거리 계산: 45도로 올려다본 나무 높이 = 거리 -->
-<symbol id="i-angle45" viewBox="0 0 64 64">
+<symbol id="i-angle45" viewBox="0.5 -0.5 63.0 63.0">
   <rect x="2" y="2" width="60" height="50" rx="6" fill="url(#g-sky2)"/>
   <rect x="2" y="48" width="60" height="12" rx="3" fill="#59B85B"/>
   <rect x="47" y="30" width="4" height="19" fill="#8A5A2B"/>
@@ -311,7 +311,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
   </g>
 </symbol>
 <!-- 좌석배치표: 스크린을 향한 영화관 좌석 줄 -->
-<symbol id="i-cinema" viewBox="0 0 64 64">
+<symbol id="i-cinema" viewBox="0.5 1.0 63.0 63.0">
   <rect x="6" y="4" width="52" height="16" rx="3" fill="url(#cv-screen)"/>
   <path d="M6 20 L2 24 H62 L58 20 Z" fill="#9AA6C2"/>
   <g fill="url(#cv-back)">
@@ -326,7 +326,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 </symbol>
 <!-- 팀 뽑기 게임: 팀 색 룰렛 -->
 <!-- 비행기 타겟: 흰 종이비행기와 속도선, 과녁 -->
-<symbol id="i-planetarget2" viewBox="0 0 64 64"><g transform="translate(45 19) scale(0.895)"><circle r="19" fill="#fff" stroke="#3B2A2A" stroke-width="2.4"/><circle r="13" fill="#E5484D"/><circle r="7.5" fill="#fff"/><circle r="3.5" fill="#E5484D"/></g><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M3 48 L13 44"/><path d="M8 56 L16 52"/></g><g transform="translate(6 20) scale(.66)"><path d="M4 28 L60 4 L28 40 Z" fill="#FFFFFF" stroke="#1B2559" stroke-width="2.4" stroke-linejoin="round"/>
+<symbol id="i-planetarget2" viewBox="1.5 -0.9 62.0 62.0"><g transform="translate(45 19) scale(0.895)"><circle r="19" fill="#fff" stroke="#3B2A2A" stroke-width="2.4"/><circle r="13" fill="#E5484D"/><circle r="7.5" fill="#fff"/><circle r="3.5" fill="#E5484D"/></g><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M3 48 L13 44"/><path d="M8 56 L16 52"/></g><g transform="translate(6 20) scale(.66)"><path d="M4 28 L60 4 L28 40 Z" fill="#FFFFFF" stroke="#1B2559" stroke-width="2.4" stroke-linejoin="round"/>
 <path d="M28 40 L60 4 L44 56 Z" fill="#D9E1F2" stroke="#1B2559" stroke-width="2.4" stroke-linejoin="round"/>
 <path d="M28 40 L37 47 L30 58 Z" fill="#A9B6D6" stroke="#1B2559" stroke-width="2.4" stroke-linejoin="round"/></g></symbol>
 <!-- 코스믹코드 해독: 외계인의 말을 알아듣기 (제작과 짝) -->
@@ -346,7 +346,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 <rect x="12" y="23" width="32" height="20" rx="10" fill="#2C3E7A" stroke="#1B2559" stroke-width="2.4"/>
 <path d="M17 29 h7" stroke="#9EC3FF" stroke-width="2.6" stroke-linecap="round"/><path d="M17 34 h3" stroke="#9EC3FF" stroke-width="2.6" stroke-linecap="round"/>
 <rect x="5" y="29" width="5" height="10" rx="2" fill="#B4BED3" stroke="#1B2559" stroke-width="1.8"/><rect x="46" y="29" width="5" height="10" rx="2" fill="#B4BED3" stroke="#1B2559" stroke-width="1.8"/><path d="M36 2 h22 a5 5 0 0 1 5 5 v13 a5 5 0 0 1 -5 5 h-12 l-7 7 v-7 h-3 a5 5 0 0 1 -5 -5 v-13 a5 5 0 0 1 5 -5 z" fill="#fff" stroke="#1B2559" stroke-width="2.4" stroke-linejoin="round"/><g fill="#2F7FD0"><circle cx="40" cy="13.5" r="2.6"/><rect x="45" y="11" width="10" height="5" rx="2.5"/></g></symbol>
-<symbol id="i-roulette" viewBox="0 0 64 64">
+<symbol id="i-roulette" viewBox="2.0 1.5 60.0 60.0">
   <g transform="translate(32 35)">
     <circle r="25" fill="#fff"/>
     <path d="M0 0 L0 -22 A22 22 0 0 1 19.05 -11 Z" fill="#E5484D"/>
@@ -360,7 +360,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
   <path d="M32 15 L26 3 H38 Z" fill="#3B4256"/>
 </symbol>
 <!-- 천체투영관: 밤하늘 아래 돔 건물 -->
-<symbol id="i-planetarium2" viewBox="0 0 64 64">
+<symbol id="i-planetarium2" viewBox="0.5 0.5 63.0 63.0">
   <rect x="2" y="2" width="60" height="60" rx="10" fill="url(#x-night)"/>
   <circle cx="49" cy="14" r="6" fill="#FFE9A8"/><circle cx="52" cy="12" r="5" fill="#1A1F5C"/>
   <g fill="#fff"><circle cx="12" cy="12" r="1.2"/><circle cx="24" cy="8" r="1"/><circle cx="34" cy="16" r="1.1"/><circle cx="18" cy="22" r=".9"/></g>
@@ -372,7 +372,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
   <g fill="#FFE07A"><rect x="11" y="50" width="7" height="4" rx="1"/><rect x="20" y="50" width="5" height="4" rx="1"/><rect x="39" y="50" width="5" height="4" rx="1"/><rect x="46" y="50" width="7" height="4" rx="1"/></g>
 </symbol>
 <!-- 라.페. 사진 공유: 카메라 렌즈 위 빛 궤적 -->
-<symbol id="i-lightcam" viewBox="0 0 64 64">
+<symbol id="i-lightcam" viewBox="2.5 1.9 57.1 57.1">
   <path d="M30 36 C 40 30, 40 14, 50 14 S 60 26, 54 32 S 44 24, 52 8" fill="none" stroke="url(#x-trail)" stroke-width="3.4" stroke-linecap="round"/>
   <path d="M30 36 C 40 30, 40 14, 50 14 S 60 26, 54 32 S 44 24, 52 8" fill="none" stroke="#fff" stroke-width="1" stroke-linecap="round" opacity=".85"/>
   <path d="M52 8l1.3-3.2 1.3 3.2 3.2 1.3-3.2 1.3-1.3 3.2-1.3-3.2-3.2-1.3z" fill="#fff"/>
@@ -426,11 +426,11 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 /* 도구 데이터: 새 링크는 이 배열에 한 줄씩 추가합니다.
    h: 도구 색(0~360 색상 각도, 날짜 칩·위젯 색), bg: 아이콘 배경색(그림이 잘 보이는 색), icon: 이모지, svg: 직접 그린 그림 id(있으면 이모지 대신 사용), big: 그림을 칸에 가득 차게, parts: 3버튼 위젯(화면 아래쪽에 모아 표시) */
 var TOOLS = [
-  { name: "비행기 타겟", h: 205, bg: "#BFE0FA", svg: "i-planetarget2",       url: "https://nysc-airplane-target.vercel.app",   icon: "✈️" },
-  { name: "회.물.공. 기록표", h: 155, bg: "#CDEFE0", svg: "i-orbitlog",        url: "https://nysc-revolution.vercel.app",        icon: "🏆" },
+  { name: "비행기 타겟", h: 205, bg: "#A9D4F5", svg: "i-planetarget2",       url: "https://nysc-airplane-target.vercel.app",   icon: "✈️" },
+  { name: "회.물.공. 기록표", h: 255, bg: "#E0D6FA", svg: "i-orbitlog",        url: "https://nysc-revolution.vercel.app",        icon: "🏆" },
   { name: "팀 뽑기 게임", h: 350, bg: "#FAD3DA", svg: "i-roulette",       url: "https://nyscdart.vercel.app",               icon: "🎯" },
-  { name: "좌석배치표", h: 120, bg: "#C6F2C4", svg: "i-cinema", url: "https://nyscseatingchart.vercel.app",       icon: "🪑" },
-  { name: "라.페. 사진 공유", h: 250, bg: "#D9D3FA", svg: "i-lightcam", url: "https://nysc-astrophotography.vercel.app/admin", icon: "📸" },
+  { name: "좌석배치표", h: 110, bg: "#C9F0C2", svg: "i-cinema", url: "https://nyscseatingchart.vercel.app",       icon: "🪑" },
+  { name: "라.페. 사진 공유", h: 172, bg: "#C4EEEA", svg: "i-lightcam", url: "https://nysc-astrophotography.vercel.app/admin", icon: "📸" },
   { name: "천체투영관", h: 28, bg: "#FBD9B8", svg: "i-planetarium2",      url: "https://nysc-planetarium.vercel.app",       icon: "🌍" },
   { name: "GPS Viewer(Vercel)", h: 225, icon: "🛰️", parts: [
     { name: "운영관리", url: "https://nyscgps.vercel.app/" },
@@ -452,10 +452,10 @@ var TOOLS = [
     { name: "게임진행", url: "https://nyscgame2.vercel.app/play" },
     { name: "QR코드",   qrOf: 1 }
   ] },
-  { name: "코스믹코드 해독", h: 140, bg: "#D6F0DF", svg: "i-alien", big: true, url: "https://nysc-space-message-sol.vercel.app", icon: "💬" },
-  { name: "코스믹코드 제작", h: 140, bg: "#D6F0DF", svg: "i-astronaut", big: true,     url: "https://nysc-space-message.vercel.app",     icon: "✉️" },
-  { name: "45도 거리 계산", h: 50, bg: "#FDF0B5", svg: "i-angle45",     url: "https://20260716.vercel.app",               icon: "🚀" },
-  { name: "실시간 GPS", h: 215, bg: "#DCE6F5",         url: "https://nysc-gps.ggaerok-kor.workers.dev/", icon: "📍", note: "시험중 사용금지" }
+  { name: "코스믹코드 해독", h: 45, bg: "#FFEBA8", svg: "i-alien", big: true, url: "https://nysc-space-message-sol.vercel.app", icon: "💬" },
+  { name: "코스믹코드 제작", h: 45, bg: "#FFEBA8", svg: "i-astronaut", big: true,     url: "https://nysc-space-message.vercel.app",     icon: "✉️" },
+  { name: "45도 거리 계산", h: 265, bg: "#E6DCF8", svg: "i-angle45",     url: "https://20260716.vercel.app",               icon: "🚀" },
+  { name: "실시간 GPS", h: 215, bg: "#D5E1F3",         url: "https://nysc-gps.ggaerok-kor.workers.dev/", icon: "📍", note: "시험중 사용금지" }
 ];
 
 /* QR 그림: 게임 진행(실행) 주소를 QR로 만든 PNG입니다. 주소가 바뀌면 새로 만들어 교체해야 합니다. */

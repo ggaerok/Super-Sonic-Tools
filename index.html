@@ -322,6 +322,10 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
   <rect x="2" y="56" width="60" height="5" rx="2" fill="#4A4F63"/>
 </symbol>
 <!-- 팀 뽑기 게임: 팀 색 룰렛 -->
+<!-- 비행기 타겟: 흰 종이비행기와 속도선, 과녁 -->
+<symbol id="i-planetarget2" viewBox="0 0 64 64"><g transform="translate(45 19) scale(0.895)"><circle r="19" fill="#fff" stroke="#3B2A2A" stroke-width="2.4"/><circle r="13" fill="#E5484D"/><circle r="7.5" fill="#fff"/><circle r="3.5" fill="#E5484D"/></g><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M3 48 L13 44"/><path d="M8 56 L16 52"/></g><g transform="translate(6 20) scale(.66)"><path d="M4 28 L60 4 L28 40 Z" fill="#FFFFFF" stroke="#1B2559" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M28 40 L60 4 L44 56 Z" fill="#D9E1F2" stroke="#1B2559" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M28 40 L37 47 L30 58 Z" fill="#A9B6D6" stroke="#1B2559" stroke-width="2.4" stroke-linejoin="round"/></g></symbol>
 <symbol id="i-roulette" viewBox="0 0 64 64">
   <g transform="translate(32 35)">
     <circle r="25" fill="#fff"/>
@@ -402,7 +406,7 @@ footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
 /* 도구 데이터: 새 링크는 이 배열에 한 줄씩 추가합니다.
    h: 도구 색(0~360 색상 각도, 날짜 칩·위젯 색), bg: 아이콘 배경색(그림이 잘 보이는 색), icon: 이모지, svg: 직접 그린 그림 id(있으면 이모지 대신 사용), parts: 3버튼 위젯(화면 아래쪽에 모아 표시) */
 var TOOLS = [
-  { name: "비행기 타겟", h: 205, bg: "#BFE0FA", svg: "i-papertarget",       url: "https://nysc-airplane-target.vercel.app",   icon: "✈️" },
+  { name: "비행기 타겟", h: 205, bg: "#BFE0FA", svg: "i-planetarget2",       url: "https://nysc-airplane-target.vercel.app",   icon: "✈️" },
   { name: "회.물.공. 기록표", h: 155, bg: "#CDEFE0", svg: "i-orbitlog",        url: "https://nysc-revolution.vercel.app",        icon: "🏆" },
   { name: "팀 뽑기 게임", h: 350, bg: "#FAD3DA", svg: "i-roulette",       url: "https://nyscdart.vercel.app",               icon: "🎯" },
   { name: "좌석배치표", h: 120, bg: "#C6F2C4", svg: "i-cinema", url: "https://nyscseatingchart.vercel.app",       icon: "🪑" },
